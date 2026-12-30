@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Safari uses this title as the bookmark's default name. -->
+<title>Save video</title>
+<meta name="description" content="A Safari bookmark that saves the YouTube video you have open to your iPhone.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<main>
+  <h1>Save YouTube videos to your iPhone</h1>
+  <p class="lead">Add one bookmark to Safari. Tap it on a YouTube video and the video lands in Photos, ready to watch offline.</p>
+
+  <h2>Set up once</h2>
+  <ol>
+    <li>
+      <h3>Copy the bookmark code</h3>
+      <button id="copy" type="button" disabled>Copy code</button>
+      <p id="copy-status" role="status"></p>
+      <textarea id="code" readonly rows="3" spellcheck="false" aria-label="Bookmark code"></textarea>
+    </li>
+    <li>
+      <h3>Bookmark this page</h3>
+      <p>Tap Share, then Add Bookmark, then Save. If you don’t see Share, tap <b aria-label="the more button">•••</b> first.</p>
+    </li>
+    <li>
+      <h3>Swap in the code</h3>
+      <p>Open your bookmarks, tap Edit, and choose <b>Save video</b>. Delete the web address, paste the code in its place, and tap Done.</p>
+    </li>
+  </ol>
+
+  <h2>Save a video</h2>
+  <ol>
+    <li>
+      <h3>Open the video in Safari</h3>
+      <p>Type <b>youtube.com</b> into Safari yourself. Tapping a YouTube link usually opens the app, where bookmarks don’t work.</p>
+    </li>
+    <li>
+      <h3>Run the bookmark</h3>
+      <p>Tap the address bar, type <b>Save video</b>, and tap the bookmark. On YouTube’s home page it asks for a link, so you can paste one from the app.</p>
+    </li>
+    <li>
+      <h3>Pick a quality</h3>
+      <p>Keep Safari open while it downloads. Then tap <b>Save to Photos</b> and choose Save Video.</p>
+    </li>
+  </ol>
+
+  <h2>Good to know</h2>
+  <ul>
+    <li>The video goes straight from YouTube to your phone. This site has no server and never sees what you save.</li>
+    <li>Quality goes up to 1080p. For long videos choose a smaller size, because Safari can run out of memory.</li>
+    <li>Live, private, age-restricted, members-only and rented videos won’t work.</li>
+    <li>YouTube changes often, and a change can break this until <a href="https://github.com/chrisvaillancourt/yt-u">the code</a> is updated. You won’t need a new bookmark.</li>
+    <li>YouTube’s terms don’t allow downloading without its permission. Save only what you have the right to keep.</li>
+  </ul>
+</main>
+</body>
+</html>
