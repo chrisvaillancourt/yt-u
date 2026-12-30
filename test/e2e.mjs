@@ -123,7 +123,8 @@ try {
   await page.getByRole('link', { name: 'Download to Files' }).waitFor({ timeout: 60_000 });
   if (process.env.SHOTS) await page.screenshot({ path: join(process.env.SHOTS, 'panel-done.png') });
   const merged = await saveFile(page, 'merged.mp4');
-  assert.equal(merged.suggested, 'A B test b video b.mp4');
+  // WebKit on Linux replaces spaces in download names.
+  assert.equal(merged.suggested.replaceAll('_', ' '), 'A B test b video b.mp4');
   const result = probe(merged.path);
   assert.deepEqual(result.streams.map((s) => s.codec_name), ['h264', 'aac']);
   assert.equal(result.streams[0].nb_read_packets, probe(join(dir, 'video.mp4')).streams[0].nb_read_packets);
